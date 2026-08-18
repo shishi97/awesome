@@ -3,6 +3,8 @@ on:
     branches: [main]
     paths:
       - 'readme.md'
+permissions:
+  contents: read
 jobs:
   lint:
     runs-on: ubuntu-latest
